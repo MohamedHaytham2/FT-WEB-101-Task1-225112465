@@ -10,7 +10,7 @@ A one-page personal profile written in plain HTML, CSS and JavaScript: no framew
 
 ![The profile page: the name arrives letter by letter in the hero, the sections reveal as the page scrolls, the interest cards lift on hover, the social icons show their names, and the theme switches to dark mode](demo/profile-page-motion.gif)
 
-That is a 20-second recording of the live site. Prefer the sharper copy? [demo/profile-page-motion.mp4](demo/profile-page-motion.mp4).
+That is a 20-second recording of the live site. The sharper copy is `demo/profile-page-motion.mp4` in this repo, and it [plays in a browser tab](https://mohamedhaytham2.github.io/FT-WEB-101-Task1-225112465/demo/profile-page-motion.mp4) as well.
 
 ## What is on the page
 
