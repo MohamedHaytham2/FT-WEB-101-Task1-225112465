@@ -8,7 +8,11 @@ Student ID: 225112465
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Profile | FT-WEB-101</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Mohamed Haytham Juma - Computer Science and Engineering student at New Mansoura University. Skills, hobbies, goals and a way to get in touch.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
     <header class="site-header" id="home">
@@ -19,12 +23,19 @@ Student ID: 225112465
                 <a href="#cards">My interests</a>
                 <a href="#contact">Contact</a>
             </div>
+            <button id="theme-button" class="theme-button" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+                <span class="theme-label">Switch to dark mode</span>
+            </button>
         </nav>
         <div class="hero">
-            <p class="eyebrow">HELLO, I'M</p>
+            <p class="eyebrow">Hello, I'm</p>
             <h1>Mohamed Haytham Juma</h1>
             <p class="hero-text">A Computer Science student who enjoys learning, creating, and solving problems.</p>
-            <a class="text-link" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
+            <div class="hero-actions">
+                <a class="button primary" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
+                <a class="button ghost" href="#contact">Send a message</a>
+            </div>
         </div>
     </header>
 
@@ -34,30 +45,46 @@ Student ID: 225112465
                 <img class="profile-photo" src="images/me.jpg" alt="My blue neon lightning cloud profile image">
             </div>
             <div class="about-copy">
-                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <p class="eyebrow">A little about me</p>
                 <h2>Curious mind. Creative energy.</h2>
                 <p>Hello! Welcome to my profile page. I am a student at New Mansoura University, Faculty of Computer Science &amp; Engineering. I enjoy exploring technology and building my skills step by step.</p>
+                <p class="about-meta">New Mansoura University <span aria-hidden="true">·</span> Faculty of Computer Science &amp; Engineering</p>
             </div>
         </section>
 
         <section id="cards" class="interests-section">
             <div class="section-heading">
-                <p class="eyebrow">WHAT I ENJOY</p>
+                <p class="eyebrow">What I enjoy</p>
                 <h2>My interests</h2>
             </div>
             <div class="cards">
                 <article class="card">
-                    <span class="card-number">01</span>
+                    <div class="card-top">
+                        <span class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M8 9 4 12l4 3M16 9l4 3-4 3M13.5 7l-3 10"/></svg>
+                        </span>
+                        <span class="card-number">01</span>
+                    </div>
                     <h3>Skills</h3>
                     <p>I enjoy learning new things, solving problems, and improving my programming skills.</p>
                 </article>
                 <article class="card">
-                    <span class="card-number">02</span>
+                    <div class="card-top">
+                        <span class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 8h10a4 4 0 0 1 4 4v2a3 3 0 0 1-5 2l-2-2h-4l-2 2a3 3 0 0 1-5-2v-2a4 4 0 0 1 4-4z"/><path d="M8 12h2M9 11v2M15.5 12h.01M17.5 13.5h.01"/></svg>
+                        </span>
+                        <span class="card-number">02</span>
+                    </div>
                     <h3>Hobbies</h3>
                     <p>I like playing football, exploring technology, and spending time with video games.</p>
                 </article>
                 <article class="card">
-                    <span class="card-number">03</span>
+                    <div class="card-top">
+                        <span class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg>
+                        </span>
+                        <span class="card-number">03</span>
+                    </div>
                     <h3>Goals</h3>
                     <p>My goal is to become a better developer and create useful projects that make a difference.</p>
                 </article>
@@ -65,29 +92,30 @@ Student ID: 225112465
         </section>
 
         <section id="contact" class="contact section-card">
-            <div>
-                <p class="eyebrow">LET'S CONNECT</p>
+            <div class="contact-copy">
+                <p class="eyebrow">Let's connect</p>
                 <h2>Send me a message</h2>
                 <p class="contact-note">Leave your name and email in the form.</p>
             </div>
-            <form action="#" method="get">
-                <label for="name">Your name</label>
-                <input type="text" id="name" name="name" placeholder="Enter your name" required>
-
-                <label for="email">Email address</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
-
-                <button class="send-button" type="submit">Send</button>
+            <form action="#" method="get" novalidate>
+                <div class="field">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </div>
+                <button class="button primary send-button" type="submit">Send</button>
+                <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
             </form>
         </section>
-
-        <button id="theme-button" class="theme-button" type="button" aria-pressed="false">Switch to dark mode</button>
     </main>
 
     <footer>
         <p>&copy; 2026 Mohamed Haytham Juma. All rights reserved.</p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=2"></script>
 </body>
 </html>
