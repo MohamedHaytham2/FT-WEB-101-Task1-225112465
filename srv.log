@@ -1,8 +1,7 @@
-127.0.0.1 - - [26/Dec/2026 17:30:03] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 17:30:03] "GET /css/style.css?v=6 HTTP/1.1" 200 -
-127.0.0.1 - - [26/Dec/2026 17:30:03] code 404, message File not found
-127.0.0.1 - - [26/Dec/2026 17:30:03] "GET /favicon.ico HTTP/1.1" 404 -
-127.0.0.1 - - [26/Dec/2026 17:30:09] "GET / HTTP/1.1" 304 -
-127.0.0.1 - - [26/Dec/2026 17:30:09] "GET /css/style.css?v=6 HTTP/1.1" 304 -
-127.0.0.1 - - [26/Dec/2026 17:30:09] code 404, message File not found
-127.0.0.1 - - [26/Dec/2026 17:30:09] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Dec/2026 17:36:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 17:36:11] "GET /images/me.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 17:36:11] "GET /js/script.js?v=5 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 17:36:11] "GET /css/style.css?v=7 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 17:36:11] code 404, message File not found
+127.0.0.1 - - [26/Dec/2026 17:36:11] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Dec/2026 17:36:13] "GET /?m=1 HTTP/1.1" 200 -
