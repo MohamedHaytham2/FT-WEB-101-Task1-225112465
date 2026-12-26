@@ -56,3 +56,27 @@ if (form) {
         form.reset();
     });
 }
+
+/* ---------- scroll reveal ---------- */
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (!reduceMotion && "IntersectionObserver" in window) {
+    const targets = Array.from(document.querySelectorAll(".about, .section-heading, .card, .contact"));
+
+    targets.forEach(function (el) { el.classList.add("reveal"); });
+
+    document.querySelectorAll(".cards .card").forEach(function (el, index) {
+        el.style.setProperty("--reveal-delay", (index * 110) + "ms");
+    });
+
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15, rootMargin: "0px 0px -8% 0px" });
+
+    targets.forEach(function (el) { observer.observe(el); });
+}
